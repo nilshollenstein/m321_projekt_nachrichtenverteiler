@@ -1,6 +1,11 @@
 # Idee
 Ein Nachrichten Service, der je nach eingeloggter Person, die gewünschten Nachrichten sendet.
 
+# Mitglieder
+- Silas Mattle
+- Nils Hollenstein
+- Gioele Parisi
+
 # Architektur
 ```mermaid
 flowchart BT
