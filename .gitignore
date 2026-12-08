@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+node_modules/
+.next/
+frontend/next-env.d.ts
